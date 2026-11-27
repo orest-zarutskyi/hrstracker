@@ -1,0 +1,6 @@
+# Light environment (.venv): the window, skeleton solver, PFERD markers, Maya scenes, video export.
+# Python 3.12. Installed by setup.bat. The network (DeepLabCut, torch) is not included: it lives in dlc_env.
+PySide6==6.12.0
+numpy==2.5.5
+scipy==1.18.1
+opencv-python==5.1.0.95

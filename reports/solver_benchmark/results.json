@@ -1,0 +1,129 @@
+{
+  "clip": "PFERD 20201128_ID_1_0007, frames 60-299 (240 frames, 30 fps)",
+  "reference": "PFERD marker mocap (mode 3d)",
+  "solver_settings": {
+    "cutoff": 8.0,
+    "foot_lock": true,
+    "carpus_limit": 5.0,
+    "straight_legs": true
+  },
+  "runs": [
+    {
+      "label": "single_23604",
+      "group": "mode",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "full",
+      "angle_err_deg": 4.67,
+      "angle_err_p90_deg": 18.15,
+      "pa_mpjpe_cm": 6.03,
+      "reproj_px": 1.72,
+      "sec_per_frame": 0.241,
+      "frames": 240
+    },
+    {
+      "label": "single_21386",
+      "group": "mode",
+      "mode": "2d",
+      "camera": "21386",
+      "ablation": "full",
+      "angle_err_deg": 4.51,
+      "angle_err_p90_deg": 16.54,
+      "pa_mpjpe_cm": 5.06,
+      "reproj_px": 1.62,
+      "sec_per_frame": 0.248,
+      "frames": 240
+    },
+    {
+      "label": "two_cam",
+      "group": "mode",
+      "mode": "2cam",
+      "camera": "23604+21386",
+      "ablation": "full",
+      "angle_err_deg": 2.35,
+      "angle_err_p90_deg": 8.25,
+      "pa_mpjpe_cm": 1.31,
+      "reproj_px": 1.3,
+      "sec_per_frame": 0.278,
+      "frames": 240
+    },
+    {
+      "label": "no_full_prior",
+      "group": "ablation",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "no_full_prior",
+      "angle_err_deg": 7.2,
+      "angle_err_p90_deg": 33.33,
+      "pa_mpjpe_cm": 13.0,
+      "reproj_px": 1.59,
+      "sec_per_frame": 0.514,
+      "frames": 240
+    },
+    {
+      "label": "no_priors",
+      "group": "ablation",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "no_priors",
+      "angle_err_deg": 13.57,
+      "angle_err_p90_deg": 42.16,
+      "pa_mpjpe_cm": 27.31,
+      "reproj_px": 1.13,
+      "sec_per_frame": 0.548,
+      "frames": 240
+    },
+    {
+      "label": "noise_1pct",
+      "group": "noise",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "full",
+      "angle_err_deg": 5.19,
+      "angle_err_p90_deg": 19.85,
+      "pa_mpjpe_cm": 6.89,
+      "reproj_px": 3.17,
+      "sec_per_frame": 0.236,
+      "frames": 240
+    },
+    {
+      "label": "noise_2pct",
+      "group": "noise",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "full",
+      "angle_err_deg": 5.88,
+      "angle_err_p90_deg": 21.53,
+      "pa_mpjpe_cm": 7.67,
+      "reproj_px": 5.29,
+      "sec_per_frame": 0.419,
+      "frames": 240
+    },
+    {
+      "label": "noise_3pct",
+      "group": "noise",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "full",
+      "angle_err_deg": 6.56,
+      "angle_err_p90_deg": 22.84,
+      "pa_mpjpe_cm": 8.33,
+      "reproj_px": 7.49,
+      "sec_per_frame": 1.517,
+      "frames": 240
+    },
+    {
+      "label": "noise_2pct_drop15",
+      "group": "noise",
+      "mode": "2d",
+      "camera": "23604",
+      "ablation": "full",
+      "angle_err_deg": 5.9,
+      "angle_err_p90_deg": 22.28,
+      "pa_mpjpe_cm": 7.67,
+      "reproj_px": 5.05,
+      "sec_per_frame": 0.365,
+      "frames": 240
+    }
+  ]
+}

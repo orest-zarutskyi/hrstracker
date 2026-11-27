@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>HRStracker — system</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#131211}
+button{font:inherit}
+</style>
+</helmet>
+<div style="width: 1440px; height: 640px; box-sizing: border-box; padding: 48px 56px; background: #131211; color: #ECE5D8; font-family: 'Segoe UI Variable Text', 'Segoe UI', Inter, system-ui, sans-serif; font-size: 13px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 56px">
+
+  <section style="display: flex; flex-direction: column; gap: 18px">
+    <h2 style="margin: 0; font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 22px; font-weight: 600">Color</h2>
+    <p style="margin: 0; color: #B3AA9C; line-height: 1.5; max-width: 52ch">The interface is almost colorless: warm graphite leaning toward arena sand. Color is left to the data, so keypoints, skeleton and timeline strips do not compete with the buttons.</p>
+    <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px">
+      <sc-for list="{{ ui }}" as="c" hint-placeholder-count="5">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 56px; background: {{ c.hex }}; border: 1px solid #3A3631"></div>
+          <span style="font-size: 12px">{{ c.name }}</span>
+          <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px; color: #8C8478">{{ c.hex }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <span style="font-size: 12px; color: #8C8478; letter-spacing: 0.06em">DATA</span>
+    <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px">
+      <sc-for list="{{ data }}" as="c" hint-placeholder-count="6">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 10px; background: {{ c.hex }}"></div>
+          <span style="font-size: 12px">{{ c.name }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <span style="font-size: 12px; color: #8C8478; letter-spacing: 0.06em">STATUS</span>
+    <div style="display: flex; gap: 22px">
+      <span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; background: #86C98F"></span>done</span>
+      <span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; background: #E2B24C"></span>working, attention</span>
+      <span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; background: #E26A5F"></span>stop, error</span>
+    </div>
+  </section>
+
+  <section style="display: flex; flex-direction: column; gap: 18px">
+    <h2 style="margin: 0; font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 22px; font-weight: 600">Fonts</h2>
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 34px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums">120 / 239</span>
+      <span style="color: #8C8478; font-size: 12px">Bahnschrift: frame number, step numbers, LF RF LH RH. Included in every Windows 10 and 11.</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 14px; font-weight: 600">Skeleton and Maya</span>
+      <span style="font-size: 13px; color: #B3AA9C">Skeleton animation smoothing, 8 Hz</span>
+      <span style="color: #8C8478; font-size: 12px">Segoe UI Variable: everything else, 12–14 px.</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 12px">23604 · 4.00 s · Maya 121</span>
+      <span style="color: #8C8478; font-size: 12px">Cascadia Mono: cameras, files, time, frame numbers in fields.</span>
+    </div>
+  </section>
+
+  <section style="display: flex; flex-direction: column; gap: 18px">
+    <h2 style="margin: 0; font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 22px; font-weight: 600">Buttons</h2>
+    <p style="margin: 0; color: #B3AA9C; line-height: 1.5">One light button per screen: the next step. Once keypoints are found, "Solve skeleton" lights up; once the skeleton is ready, "Save video" does.</p>
+    <div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+      <button style="height: 34px; padding: 0 18px; background: #ECE5D8; color: #171512; border: 1px solid #ECE5D8; border-radius: 3px; font-weight: 600">Save video</button>
+      <button style="height: 34px; padding: 0 18px; background: transparent; color: #ECE5D8; border: 1px solid #3A3631; border-radius: 3px">Solve skeleton again</button>
+      <button style="height: 30px; padding: 0 12px; background: transparent; color: #B3AA9C; border: 1px solid transparent; border-radius: 3px">Results folder</button>
+      <button style="height: 34px; padding: 0 16px; background: transparent; color: #E26A5F; border: 1px solid #5A2C27; border-radius: 3px">Stop</button>
+    </div>
+    <ul style="margin: 0; padding-left: 18px; color: #8C8478; line-height: 1.6; font-size: 12px">
+      <li>No cards or rounded corners: panels are separated by a 1 px line, 3 px radius only on fields and buttons.</li>
+      <li>Hoof stance tracks are colored by side, like keypoints: left blue, right red.</li>
+      <li>Step status is plain text in the section heading, no badges.</li>
+    </ul>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":640}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      ui: [
+        { name: 'Background', hex: '#131211' },
+        { name: 'Panel', hex: '#181715' },
+        { name: 'Line', hex: '#2C2925' },
+        { name: 'Secondary text', hex: '#8C8478' },
+        { name: 'Text, button', hex: '#ECE5D8' }
+      ],
+      data: [
+        { name: 'Left side', hex: '#5AA9FF' },
+        { name: 'Right', hex: '#FF6B7A' },
+        { name: 'Middle', hex: '#43D9C6' },
+        { name: 'Skeleton', hex: '#F59E5B' },
+        { name: 'Disputed', hex: '#FF5C8A' },
+        { name: 'Pelvis, cursor', hex: '#E9BE5A' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

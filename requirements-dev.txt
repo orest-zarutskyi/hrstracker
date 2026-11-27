@@ -1,0 +1,6 @@
+# Tests, lint and README media (tools/make_media.py). Install on top of requirements.txt:
+#   .venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+pytest
+ruff
+matplotlib
+pillow

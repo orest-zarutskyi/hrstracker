@@ -1,0 +1,1018 @@
+{
+ "format": "horse-mocap-skeleton",
+ "version": 1,
+ "units": "cm",
+ "up": "Y",
+ "forward": "Z",
+ "left": "X",
+ "source": [
+  "20201128_ID_1_0007_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0001_Miqus_37_23350_2Dkp.npz",
+  "20201128_ID_1_0002_Miqus_37_23350_2Dkp.npz",
+  "20201128_ID_1_0003_Miqus_37_23350_2Dkp.npz",
+  "20201128_ID_1_0004_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0005_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0006_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0008_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0009_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0010_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0011_Miqus_46_23350_2Dkp.npz",
+  "20201128_ID_1_0012_Miqus_46_23350_2Dkp.npz"
+ ],
+ "joints": [
+  {
+   "name": "pelvis",
+   "parent": null,
+   "end": false,
+   "rest": [
+    0.0,
+    146.227,
+    0.0
+   ],
+   "offset": [
+    0.0,
+    146.227,
+    0.0
+   ]
+  },
+  {
+   "name": "spine_1",
+   "parent": "pelvis",
+   "end": false,
+   "rest": [
+    0.0,
+    172.644,
+    28.689
+   ],
+   "offset": [
+    0.0,
+    26.416,
+    28.689
+   ]
+  },
+  {
+   "name": "spine_2",
+   "parent": "spine_1",
+   "end": false,
+   "rest": [
+    0.0,
+    167.432,
+    75.108
+   ],
+   "offset": [
+    0.0,
+    -5.212,
+    46.418
+   ]
+  },
+  {
+   "name": "spine_3",
+   "parent": "spine_2",
+   "end": false,
+   "rest": [
+    0.0,
+    176.203,
+    129.643
+   ],
+   "offset": [
+    0.0,
+    8.771,
+    54.535
+   ]
+  },
+  {
+   "name": "neck_1",
+   "parent": "spine_3",
+   "end": false,
+   "rest": [
+    0.0,
+    149.742,
+    181.994
+   ],
+   "offset": [
+    0.0,
+    -26.461,
+    52.352
+   ]
+  },
+  {
+   "name": "neck_2",
+   "parent": "neck_1",
+   "end": false,
+   "rest": [
+    0.0,
+    165.385,
+    198.321
+   ],
+   "offset": [
+    0.0,
+    15.643,
+    16.327
+   ]
+  },
+  {
+   "name": "neck_3",
+   "parent": "neck_2",
+   "end": false,
+   "rest": [
+    0.0,
+    179.534,
+    220.662
+   ],
+   "offset": [
+    0.0,
+    14.149,
+    22.341
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "neck_3",
+   "end": false,
+   "rest": [
+    0.0,
+    176.465,
+    237.661
+   ],
+   "offset": [
+    0.0,
+    -3.069,
+    16.999
+   ]
+  },
+  {
+   "name": "head_end",
+   "parent": "head",
+   "end": true,
+   "rest": [
+    0.0,
+    136.29,
+    237.116
+   ],
+   "offset": [
+    0.0,
+    -40.175,
+    -0.545
+   ]
+  },
+  {
+   "name": "tail_1",
+   "parent": "pelvis",
+   "end": false,
+   "rest": [
+    0.0,
+    162.941,
+    -21.116
+   ],
+   "offset": [
+    0.0,
+    16.714,
+    -21.116
+   ]
+  },
+  {
+   "name": "tail_2",
+   "parent": "tail_1",
+   "end": false,
+   "rest": [
+    0.0,
+    146.255,
+    -34.661
+   ],
+   "offset": [
+    0.0,
+    -16.686,
+    -13.544
+   ]
+  },
+  {
+   "name": "tail_3",
+   "parent": "tail_2",
+   "end": true,
+   "rest": [
+    0.0,
+    125.705,
+    -43.013
+   ],
+   "offset": [
+    0.0,
+    -20.55,
+    -8.352
+   ]
+  },
+  {
+   "name": "l_scapula",
+   "parent": "spine_3",
+   "end": false,
+   "rest": [
+    11.592,
+    154.452,
+    147.465
+   ],
+   "offset": [
+    11.592,
+    -21.751,
+    17.822
+   ]
+  },
+  {
+   "name": "l_shoulder",
+   "parent": "l_scapula",
+   "end": false,
+   "rest": [
+    15.646,
+    121.374,
+    158.911
+   ],
+   "offset": [
+    4.055,
+    -33.078,
+    11.447
+   ]
+  },
+  {
+   "name": "l_elbow",
+   "parent": "l_shoulder",
+   "end": false,
+   "rest": [
+    15.157,
+    92.777,
+    136.297
+   ],
+   "offset": [
+    -0.489,
+    -28.598,
+    -22.614
+   ]
+  },
+  {
+   "name": "l_carpus",
+   "parent": "l_elbow",
+   "end": false,
+   "rest": [
+    18.323,
+    45.893,
+    134.105
+   ],
+   "offset": [
+    3.166,
+    -46.884,
+    -2.192
+   ]
+  },
+  {
+   "name": "l_fetlock_front",
+   "parent": "l_carpus",
+   "end": false,
+   "rest": [
+    18.617,
+    16.931,
+    129.515
+   ],
+   "offset": [
+    0.293,
+    -28.961,
+    -4.59
+   ]
+  },
+  {
+   "name": "l_hoof_front",
+   "parent": "l_fetlock_front",
+   "end": true,
+   "rest": [
+    17.641,
+    3.0,
+    128.28
+   ],
+   "offset": [
+    -0.976,
+    -13.931,
+    -1.236
+   ]
+  },
+  {
+   "name": "l_hip",
+   "parent": "pelvis",
+   "end": false,
+   "rest": [
+    19.286,
+    146.227,
+    -0.0
+   ],
+   "offset": [
+    19.286,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "l_stifle",
+   "parent": "l_hip",
+   "end": false,
+   "rest": [
+    19.768,
+    96.424,
+    16.107
+   ],
+   "offset": [
+    0.483,
+    -49.804,
+    16.107
+   ]
+  },
+  {
+   "name": "l_hock",
+   "parent": "l_stifle",
+   "end": false,
+   "rest": [
+    13.111,
+    53.954,
+    -3.858
+   ],
+   "offset": [
+    -6.658,
+    -42.469,
+    -19.965
+   ]
+  },
+  {
+   "name": "l_fetlock_back",
+   "parent": "l_hock",
+   "end": false,
+   "rest": [
+    13.503,
+    19.119,
+    1.609
+   ],
+   "offset": [
+    0.392,
+    -34.835,
+    5.467
+   ]
+  },
+  {
+   "name": "l_hoof_back",
+   "parent": "l_fetlock_back",
+   "end": true,
+   "rest": [
+    12.044,
+    5.414,
+    1.015
+   ],
+   "offset": [
+    -1.458,
+    -13.705,
+    -0.594
+   ]
+  },
+  {
+   "name": "r_scapula",
+   "parent": "spine_3",
+   "end": false,
+   "rest": [
+    -11.592,
+    154.452,
+    147.465
+   ],
+   "offset": [
+    -11.592,
+    -21.751,
+    17.822
+   ]
+  },
+  {
+   "name": "r_shoulder",
+   "parent": "r_scapula",
+   "end": false,
+   "rest": [
+    -15.646,
+    121.374,
+    158.911
+   ],
+   "offset": [
+    -4.055,
+    -33.078,
+    11.447
+   ]
+  },
+  {
+   "name": "r_elbow",
+   "parent": "r_shoulder",
+   "end": false,
+   "rest": [
+    -15.157,
+    92.777,
+    136.297
+   ],
+   "offset": [
+    0.489,
+    -28.598,
+    -22.614
+   ]
+  },
+  {
+   "name": "r_carpus",
+   "parent": "r_elbow",
+   "end": false,
+   "rest": [
+    -18.323,
+    45.893,
+    134.105
+   ],
+   "offset": [
+    -3.166,
+    -46.884,
+    -2.192
+   ]
+  },
+  {
+   "name": "r_fetlock_front",
+   "parent": "r_carpus",
+   "end": false,
+   "rest": [
+    -18.617,
+    16.931,
+    129.515
+   ],
+   "offset": [
+    -0.293,
+    -28.961,
+    -4.59
+   ]
+  },
+  {
+   "name": "r_hoof_front",
+   "parent": "r_fetlock_front",
+   "end": true,
+   "rest": [
+    -17.641,
+    3.0,
+    128.28
+   ],
+   "offset": [
+    0.976,
+    -13.931,
+    -1.236
+   ]
+  },
+  {
+   "name": "r_hip",
+   "parent": "pelvis",
+   "end": false,
+   "rest": [
+    -19.286,
+    146.227,
+    -0.0
+   ],
+   "offset": [
+    -19.286,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "r_stifle",
+   "parent": "r_hip",
+   "end": false,
+   "rest": [
+    -19.768,
+    96.424,
+    16.107
+   ],
+   "offset": [
+    -0.483,
+    -49.804,
+    16.107
+   ]
+  },
+  {
+   "name": "r_hock",
+   "parent": "r_stifle",
+   "end": false,
+   "rest": [
+    -13.111,
+    53.954,
+    -3.858
+   ],
+   "offset": [
+    6.658,
+    -42.469,
+    -19.965
+   ]
+  },
+  {
+   "name": "r_fetlock_back",
+   "parent": "r_hock",
+   "end": false,
+   "rest": [
+    -13.503,
+    19.119,
+    1.609
+   ],
+   "offset": [
+    -0.392,
+    -34.835,
+    5.467
+   ]
+  },
+  {
+   "name": "r_hoof_back",
+   "parent": "r_fetlock_back",
+   "end": true,
+   "rest": [
+    -12.044,
+    5.414,
+    1.015
+   ],
+   "offset": [
+    1.458,
+    -13.705,
+    -0.594
+   ]
+  }
+ ],
+ "bone_cm": {
+  "spine_1": 39.0,
+  "spine_2": 46.71,
+  "spine_3": 55.24,
+  "neck_1": 58.66,
+  "neck_2": 22.61,
+  "neck_3": 26.44,
+  "head": 17.27,
+  "head_end": 40.18,
+  "tail_1": 26.93,
+  "tail_2": 21.49,
+  "tail_3": 22.18,
+  "l_scapula": 30.42,
+  "l_shoulder": 35.24,
+  "l_elbow": 36.46,
+  "l_carpus": 47.04,
+  "l_fetlock_front": 29.32,
+  "l_hoof_front": 14.02,
+  "l_hip": 19.29,
+  "l_stifle": 52.35,
+  "l_hock": 47.4,
+  "l_fetlock_back": 35.26,
+  "l_hoof_back": 13.8,
+  "r_scapula": 30.42,
+  "r_shoulder": 35.24,
+  "r_elbow": 36.46,
+  "r_carpus": 47.04,
+  "r_fetlock_front": 29.32,
+  "r_hoof_front": 14.02,
+  "r_hip": 19.29,
+  "r_stifle": 52.35,
+  "r_hock": 47.4,
+  "r_fetlock_back": 35.26,
+  "r_hoof_back": 13.8
+ },
+ "markers": {
+  "C_Poll_1": {
+   "joint": "head",
+   "offset": [
+    0.0,
+    6.0,
+    -6.0
+   ],
+   "guessed": true
+  },
+  "C_Forehead_2": {
+   "joint": "head",
+   "offset": [
+    0.0,
+    -3.045,
+    8.34
+   ]
+  },
+  "C_Back_1_10": {
+   "joint": "spine_3",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "C_Back_2_11": {
+   "joint": "spine_2",
+   "offset": [
+    0.0,
+    -0.575,
+    27.467
+   ]
+  },
+  "C_Back_3_12": {
+   "joint": "spine_2",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "C_Back_4_13": {
+   "joint": "spine_1",
+   "offset": [
+    0.0,
+    -1.058,
+    21.832
+   ]
+  },
+  "C_Back_5_14": {
+   "joint": "spine_1",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "C_Back_6_15": {
+   "joint": "pelvis",
+   "offset": [
+    0.0,
+    21.829,
+    2.145
+   ]
+  },
+  "C_Tail_1_16": {
+   "joint": "tail_1",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "C_Tail_2_17": {
+   "joint": "tail_2",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "C_Tail_3_18": {
+   "joint": "tail_3",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "C_Chestpoint_19": {
+   "joint": "spine_3",
+   "offset": [
+    0.0,
+    -63.78,
+    40.758
+   ]
+  },
+  "L_Temple_3": {
+   "joint": "head",
+   "offset": [
+    12.402,
+    0.244,
+    0.886
+   ]
+  },
+  "R_Temple_3": {
+   "joint": "head",
+   "offset": [
+    -12.402,
+    0.244,
+    0.886
+   ]
+  },
+  "L_Cheek_4": {
+   "joint": "head",
+   "offset": [
+    10.46,
+    -20.595,
+    4.808
+   ]
+  },
+  "R_Cheek_4": {
+   "joint": "head",
+   "offset": [
+    -10.46,
+    -20.595,
+    4.808
+   ]
+  },
+  "L_Jaw_5": {
+   "joint": "head",
+   "offset": [
+    6.292,
+    -24.068,
+    -18.523
+   ]
+  },
+  "R_Jaw_5": {
+   "joint": "head",
+   "offset": [
+    -6.292,
+    -24.068,
+    -18.523
+   ]
+  },
+  "L_Chin_6": {
+   "joint": "head",
+   "offset": [
+    2.318,
+    -39.154,
+    -0.525
+   ]
+  },
+  "R_Chin_6": {
+   "joint": "head",
+   "offset": [
+    -2.318,
+    -39.154,
+    -0.525
+   ]
+  },
+  "L_Neck_1_7": {
+   "joint": "neck_3",
+   "offset": [
+    10.751,
+    0.064,
+    0.685
+   ]
+  },
+  "R_Neck_1_7": {
+   "joint": "neck_3",
+   "offset": [
+    -10.751,
+    0.064,
+    0.685
+   ]
+  },
+  "L_Neck_2_8": {
+   "joint": "neck_2",
+   "offset": [
+    10.37,
+    -0.161,
+    0.588
+   ]
+  },
+  "R_Neck_2_8": {
+   "joint": "neck_2",
+   "offset": [
+    -10.37,
+    -0.161,
+    0.588
+   ]
+  },
+  "L_Neck_3_9": {
+   "joint": "neck_1",
+   "offset": [
+    12.059,
+    -0.087,
+    0.784
+   ]
+  },
+  "R_Neck_3_9": {
+   "joint": "neck_1",
+   "offset": [
+    -12.059,
+    -0.087,
+    0.784
+   ]
+  },
+  "L_ShoulderBlade_20": {
+   "joint": "l_scapula",
+   "offset": [
+    6.0,
+    0.004,
+    0.0
+   ]
+  },
+  "R_ShoulderBlade_20": {
+   "joint": "r_scapula",
+   "offset": [
+    -6.0,
+    0.004,
+    0.0
+   ]
+  },
+  "L_ShoulderJoint_21": {
+   "joint": "l_shoulder",
+   "offset": [
+    9.0,
+    0.007,
+    0.0
+   ]
+  },
+  "R_ShoulderJoint_21": {
+   "joint": "r_shoulder",
+   "offset": [
+    -9.0,
+    0.007,
+    0.0
+   ]
+  },
+  "L_ElbowJoint_22": {
+   "joint": "l_elbow",
+   "offset": [
+    8.0,
+    0.005,
+    0.0
+   ]
+  },
+  "R_ElbowJoint_22": {
+   "joint": "r_elbow",
+   "offset": [
+    -8.0,
+    0.005,
+    0.0
+   ]
+  },
+  "L_CarpalJoint_23": {
+   "joint": "l_carpus",
+   "offset": [
+    4.0,
+    0.01,
+    0.0
+   ]
+  },
+  "R_CarpalJoint_23": {
+   "joint": "r_carpus",
+   "offset": [
+    -4.0,
+    0.01,
+    0.0
+   ]
+  },
+  "LF_FetlockJoint_24": {
+   "joint": "l_fetlock_front",
+   "offset": [
+    3.0,
+    0.019,
+    0.0
+   ]
+  },
+  "RF_FetlockJoint_24": {
+   "joint": "r_fetlock_front",
+   "offset": [
+    -3.0,
+    0.019,
+    0.0
+   ]
+  },
+  "LF_Hoof_Back_72": {
+   "joint": "l_hoof_front",
+   "offset": [
+    3.0,
+    0.013,
+    -0.0
+   ]
+  },
+  "RF_Hoof_Back_72": {
+   "joint": "r_hoof_front",
+   "offset": [
+    -3.0,
+    0.013,
+    -0.0
+   ]
+  },
+  "L_Pelvis_1_25": {
+   "joint": "pelvis",
+   "offset": [
+    24.38,
+    18.23,
+    45.61
+   ]
+  },
+  "R_Pelvis_1_25": {
+   "joint": "pelvis",
+   "offset": [
+    -24.38,
+    18.23,
+    45.61
+   ]
+  },
+  "L_Pelvis_2_26": {
+   "joint": "pelvis",
+   "offset": [
+    10.557,
+    2.261,
+    -14.823
+   ]
+  },
+  "R_Pelvis_2_26": {
+   "joint": "pelvis",
+   "offset": [
+    -10.557,
+    2.261,
+    -14.823
+   ]
+  },
+  "L_HipJoint_27": {
+   "joint": "l_hip",
+   "offset": [
+    8.0,
+    0.0,
+    -0.0
+   ]
+  },
+  "R_HipJoint_27": {
+   "joint": "r_hip",
+   "offset": [
+    -8.0,
+    0.0,
+    -0.0
+   ]
+  },
+  "L_StifleJoint_28": {
+   "joint": "l_stifle",
+   "offset": [
+    8.0,
+    0.001,
+    0.0
+   ]
+  },
+  "R_StifleJoint_28": {
+   "joint": "r_stifle",
+   "offset": [
+    -8.0,
+    0.001,
+    0.0
+   ]
+  },
+  "L_PointOfHock_29": {
+   "joint": "l_hock",
+   "offset": [
+    -2.406,
+    9.302,
+    -8.611
+   ]
+  },
+  "R_PointOfHock_29": {
+   "joint": "r_hock",
+   "offset": [
+    2.406,
+    9.302,
+    -8.611
+   ]
+  },
+  "L_HockJoint_30": {
+   "joint": "l_hock",
+   "offset": [
+    4.0,
+    0.002,
+    -0.0
+   ]
+  },
+  "R_HockJoint_30": {
+   "joint": "r_hock",
+   "offset": [
+    -4.0,
+    0.002,
+    -0.0
+   ]
+  },
+  "LH_FetlockJoint_31": {
+   "joint": "l_fetlock_back",
+   "offset": [
+    3.0,
+    0.006,
+    -0.0
+   ]
+  },
+  "RH_FetlockJoint_31": {
+   "joint": "r_fetlock_back",
+   "offset": [
+    -3.0,
+    0.006,
+    -0.0
+   ]
+  },
+  "LH_Hoof_Back_75": {
+   "joint": "l_hoof_back",
+   "offset": [
+    3.0,
+    0.01,
+    0.0
+   ]
+  },
+  "RH_Hoof_Back_75": {
+   "joint": "r_hoof_back",
+   "offset": [
+    -3.0,
+    0.01,
+    0.0
+   ]
+  }
+ },
+ "medial_cm": {
+  "scapula": 6.0,
+  "shoulder": 9.0,
+  "elbow": 8.0,
+  "carpus": 4.0,
+  "fetlock_front": 3.0,
+  "hoof_front": 3.0,
+  "hip": 8.0,
+  "stifle": 8.0,
+  "hock": 4.0,
+  "fetlock_back": 3.0,
+  "hoof_back": 3.0
+ },
+ "pelvis_height_cm": 146.23
+}

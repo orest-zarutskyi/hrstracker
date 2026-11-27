@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use HRStracker, please cite it as below, and cite PFERD, SuperAnimal and Horse-30 for the data and weights it builds on."
+title: "HRStracker: markerless horse motion capture from ordinary video"
+type: software
+authors:
+  - family-names: Zarutskyi
+    given-names: Orest
+version: "0.8"
+license: MIT
+date-released: "2026-11-27"
+keywords:
+  - pose estimation
+  - animal motion capture
+  - DeepLabCut
+  - 3D reconstruction
+  - active learning
+  - Maya

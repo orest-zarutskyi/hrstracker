@@ -1,0 +1,22 @@
+[project]
+name = "hrstracker"
+version = "0.8.0"
+description = "Markerless horse motion capture from ordinary video: 54-keypoint pose network, 3D skeleton solver, Maya export"
+requires-python = ">=3.12"
+authors = [{ name = "Orest Zarutskyi" }]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".venv", "dlc_env", "data", "test_data", "_archive"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+# scripts put their own folder on sys.path before importing siblings; the Maya tool runs inside Maya
+ignore = ["E402", "E501", "E731", "E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

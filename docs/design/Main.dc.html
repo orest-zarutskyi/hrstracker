@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>HRStracker — window</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#131211}
+a{color:#ECE5D8}a:hover{color:#FFFFFF}
+button{font:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ECE5D8;outline-offset:1px}
+select,input{font:inherit}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 1440px; height: 900px; margin: 0 auto; display: flex; flex-direction: column; background: #131211; color: #ECE5D8; font-family: 'Segoe UI Variable Text', 'Segoe UI', Inter, system-ui, sans-serif; font-size: 13px; overflow: hidden">
+
+  <!-- title bar: which take is open -->
+  <header style="height: 48px; flex: none; display: flex; align-items: center; gap: 16px; padding: 0 16px 0 18px; border-bottom: 1px solid #2C2925; background: #181715">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ECE5D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l3 1.4h7L17 6l2.5 2.2"></path><path d="M7 11.4L5 18"></path><path d="M14 11.4l2.4 6.6"></path></svg>
+      <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 17px; font-weight: 600; letter-spacing: 0.01em">HRStracker</span>
+    </div>
+    <div style="width: 1px; height: 22px; background: #2C2925"></div>
+    <div style="display: flex; align-items: baseline; gap: 12px; min-width: 0">
+      <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 13px">20201128_ID_1_0007</span>
+      <span style="color: #8C8478; white-space: nowrap">2 cameras · 1920×1088 · 30 fps · 240 frames</span>
+    </div>
+    <div style="flex: 1"></div>
+    <span style="display: flex; align-items: center; gap: 8px; color: #B3AA9C; white-space: nowrap"><span style="width: 7px; height: 7px; background: #E2B24C"></span>No network · keypoints from PFERD markers</span>
+    <button style="height: 30px; padding: 0 12px; background: transparent; color: #B3AA9C; border: 1px solid transparent; border-radius: 3px">Results folder</button>
+    <button style="height: 30px; padding: 0 12px; background: transparent; color: #B3AA9C; border: 1px solid #2C2925; border-radius: 3px">Log <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; color: #ECE5D8">18</span></button>
+  </header>
+
+  <div style="flex: 1; min-height: 0; display: flex">
+
+    <!-- left column: workflow steps, in order -->
+    <aside style="width: 316px; flex: none; background: #181715; border-right: 1px solid #2C2925; display: flex; flex-direction: column; overflow: hidden">
+
+      <section style="padding: 14px 18px 16px; border-bottom: 1px solid #2C2925; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; align-items: baseline; gap: 10px">
+          <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 15px; color: #8C8478">1</span>
+          <h2 style="margin: 0; font-size: 14px; font-weight: 600">Video</h2>
+          <span style="margin-left: auto; color: #86C98F; font-size: 12px">2 cameras</span>
+        </div>
+        <div style="display: flex; flex-direction: column">
+          <button style="display: grid; grid-template-columns: 16px 1fr; gap: 2px 10px; align-items: center; text-align: left; padding: 7px 8px; background: #26231F; border: none; border-radius: 3px; color: #ECE5D8">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#86C98F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.4l2.8 2.8 6.2-6.5"></path></svg>
+            <span style="font-weight: 600">Camera 23604 <span style="font-weight: 400; color: #8C8478">· main</span></span>
+            <span></span>
+            <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px; color: #8C8478; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">…0007_Miqus_58_23604.avi</span>
+          </button>
+          <button style="display: grid; grid-template-columns: 16px 1fr; gap: 2px 10px; align-items: center; text-align: left; padding: 7px 8px; background: transparent; border: none; border-radius: 3px; color: #ECE5D8">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#86C98F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.4l2.8 2.8 6.2-6.5"></path></svg>
+            <span style="font-weight: 600">Camera 21386</span>
+            <span></span>
+            <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px; color: #8C8478; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">…0007_Miqus_63_21386.avi</span>
+          </button>
+        </div>
+        <div style="display: flex; gap: 6px">
+          <button style="flex: 1; height: 32px; background: transparent; color: #ECE5D8; border: 1px solid #3A3631; border-radius: 3px">Add video</button>
+          <button style="height: 32px; padding: 0 10px; background: transparent; color: #B3AA9C; border: 1px solid transparent; border-radius: 3px">Name</button>
+          <button style="height: 32px; padding: 0 10px; background: transparent; color: #B3AA9C; border: 1px solid transparent; border-radius: 3px">Remove</button>
+        </div>
+      </section>
+
+      <section style="padding: 14px 18px 16px; border-bottom: 1px solid #2C2925; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; align-items: baseline; gap: 10px">
+          <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 15px; color: #8C8478">2</span>
+          <h2 style="margin: 0; font-size: 14px; font-weight: 600">Keypoints on video</h2>
+          <span style="margin-left: auto; color: #86C98F; font-size: 12px">done</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 92px 1fr; gap: 8px 10px; align-items: center">
+          <label for="pose" style="color: #8C8478">Model</label>
+          <select id="pose" style="height: 30px; background: #131211; color: #ECE5D8; border: 1px solid #2C2925; border-radius: 3px; padding: 0 8px"><option>PFERD markers</option></select>
+          <label for="thr" style="color: #8C8478">Threshold</label>
+          <div style="display: flex; align-items: center; gap: 10px"><input id="thr" type="range" min="0" max="100" value="50" style="flex: 1; accent-color: #ECE5D8"><span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 12px">0,50</span></div>
+        </div>
+        <div style="display: flex; gap: 6px">
+          <button style="flex: 1; height: 34px; background: transparent; color: #ECE5D8; border: 1px solid #3A3631; border-radius: 3px">Find keypoints again</button>
+        </div>
+        <p style="margin: 0; color: #8C8478; font-size: 12px; line-height: 1.45">240 of 240 frames on both cameras. 80 % of keypoints above threshold; far side hidden.</p>
+      </section>
+
+      <section style="padding: 14px 18px 16px; border-bottom: 1px solid #2C2925; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; align-items: baseline; gap: 10px">
+          <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 15px; color: #8C8478">3</span>
+          <h2 style="margin: 0; font-size: 14px; font-weight: 600">Skeleton and Maya</h2>
+          <span style="margin-left: auto; color: #86C98F; font-size: 12px">done</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 92px 1fr; gap: 8px 10px; align-items: center">
+          <label for="mode" style="color: #8C8478">Mode</label>
+          <select id="mode" style="height: 30px; background: #131211; color: #ECE5D8; border: 1px solid #2C2925; border-radius: 3px; padding: 0 8px"><option>Two cameras</option></select>
+          <label for="smooth" style="color: #8C8478">Smoothing</label>
+          <input id="smooth" value="8 Hz" style="height: 28px; background: #131211; color: #ECE5D8; border: 1px solid #2C2925; border-radius: 3px; padding: 0 8px; box-sizing: border-box">
+        </div>
+        <button style="height: 34px; background: transparent; color: #ECE5D8; border: 1px solid #3A3631; border-radius: 3px">Solve skeleton again</button>
+        <div style="display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: baseline; padding: 10px 0 0; border-top: 1px solid #2C2925">
+          <span style="font-size: 12px; color: #8C8478">Maya scene</span>
+          <a href="#" style="font-size: 12px">Open folder</a>
+          <span style="grid-column: 1 / -1; font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px; color: #B3AA9C; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">…23604_9a74bc.pferd54_horse_2cam.ma</span>
+        </div>
+        <button style="display: flex; justify-content: space-between; align-items: center; height: 30px; padding: 0; background: transparent; border: none; color: #B3AA9C">Solver settings <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px; color: #8C8478">9 · default</span></button>
+      </section>
+
+      <button style="display: flex; justify-content: space-between; align-items: center; height: 44px; padding: 0 18px; background: transparent; border: none; border-bottom: 1px solid #2C2925; color: #ECE5D8; font-weight: 600">Pelvis trajectory <span style="color: #8C8478; font-weight: 400; font-size: 12px">not edited</span></button>
+      <button style="display: flex; justify-content: space-between; align-items: center; height: 44px; padding: 0 18px; background: transparent; border: none; border-bottom: 1px solid #2C2925; color: #ECE5D8; font-weight: 600">Network fine-tuning <span style="color: #8C8478; font-weight: 400; font-size: 12px">needs DeepLabCut</span></button>
+    </aside>
+
+    <!-- workspace: two videos, 3D, timeline with hoof stance -->
+    <main style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+      <div style="flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1px; background: #2C2925">
+
+        <div style="background: #0E0D0C; display: flex; flex-direction: column; min-height: 0">
+          <div style="height: 36px; flex: none; display: flex; align-items: center; gap: 16px; padding: 0 12px; background: #181715; border-bottom: 1px solid #2C2925">
+            <span style="font-weight: 600">Video</span>
+            <label style="display: flex; align-items: center; gap: 6px; color: #B3AA9C"><input type="checkbox" checked style="accent-color: #ECE5D8">Bones</label>
+            <label style="display: flex; align-items: center; gap: 6px; color: #B3AA9C"><input type="checkbox" style="accent-color: #ECE5D8">Smooth keypoints</label>
+            <span style="margin-left: auto; display: flex; gap: 14px; color: #8C8478; font-size: 12px">
+              <span style="display: flex; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #5AA9FF"></span>left side</span>
+              <span style="display: flex; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FF6B7A"></span>right</span>
+              <span style="display: flex; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #43D9C6"></span>middle</span>
+            </span>
+          </div>
+          <div style="flex: 1; min-height: 0; display: grid; grid-template-rows: 1fr 1fr; gap: 4px; padding: 4px">
+            <div style="position: relative; min-height: 0; display: flex; justify-content: center">
+              <img src="/_blob/18d0b6904afe2b4f321c3337e6692e99" alt="Camera 23604, frame 120: horse trotting, keypoints on body" style="height: 100%; max-width: 100%; object-fit: contain">
+              <span style="position: absolute; left: 10px; top: 8px; padding: 2px 6px; background: rgba(14,13,12,0.78); font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px">23604 · main</span>
+            </div>
+            <div style="position: relative; min-height: 0; display: flex; justify-content: center">
+              <img src="/_blob/1b87dbb123d88ae5bff0f89111ee4e76" alt="Camera 21386, frame 120: horse from the front, keypoints on body" style="height: 100%; max-width: 100%; object-fit: contain">
+              <span style="position: absolute; left: 10px; top: 8px; padding: 2px 6px; background: rgba(14,13,12,0.78); font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 11px">21386</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: #0E0D0C; display: flex; flex-direction: column; min-height: 0">
+          <div style="height: 36px; flex: none; display: flex; align-items: center; gap: 16px; padding: 0 12px; background: #181715; border-bottom: 1px solid #2C2925">
+            <span style="font-weight: 600">3D skeleton</span>
+            <span style="color: #8C8478">two cameras</span>
+            <label style="margin-left: auto; display: flex; align-items: center; gap: 6px; color: #B3AA9C"><input type="checkbox" checked style="accent-color: #ECE5D8">Follow</label>
+            <label style="display: flex; align-items: center; gap: 6px; color: #B3AA9C"><input type="checkbox" checked style="accent-color: #ECE5D8">Video camera</label>
+          </div>
+          <div style="flex: 1; min-height: 0; display: flex; justify-content: center; overflow: hidden">
+            <img src="/_blob/ee528b9c5b26600a81d31c2bef41f906" alt="3D horse skeleton at frame 120, yellow line is the pelvis path" style="height: 100%; max-width: 100%; object-fit: cover">
+          </div>
+          <div style="height: 34px; flex: none; display: flex; align-items: stretch; padding: 0 6px; background: #181715; border-top: 1px solid #2C2925">
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid #ECE5D8; color: #ECE5D8">Left</button>
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid transparent; color: #8C8478">Right</button>
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid transparent; color: #8C8478">Front</button>
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid transparent; color: #8C8478">Back</button>
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid transparent; color: #8C8478">3/4 front</button>
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid transparent; color: #8C8478">3/4 back</button>
+            <button style="padding: 0 9px; background: transparent; border: none; border-bottom: 2px solid transparent; color: #8C8478">Top</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- transport and timeline -->
+      <div style="flex: none; background: #181715; border-top: 1px solid #2C2925; padding: 10px 16px 12px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; gap: 14px">
+          <button aria-label="Play" style="width: 36px; height: 34px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid #3A3631; border-radius: 3px">
+            <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.6v8.8l7.2-4.4z" fill="#ECE5D8"></path></svg>
+          </button>
+          <div style="display: flex; align-items: baseline; gap: 8px; font-variant-numeric: tabular-nums">
+            <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 28px; line-height: 1; font-weight: 600">120</span>
+            <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 16px; color: #8C8478">/ 239</span>
+            <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 12px; color: #B3AA9C; margin-left: 6px">4.00 s</span>
+            <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 12px; color: #8C8478">Maya 121</span>
+          </div>
+          <div style="flex: 1"></div>
+          <span style="color: #8C8478">Range</span>
+          <input aria-label="First frame" value="0" style="width: 54px; height: 28px; box-sizing: border-box; background: #131211; color: #ECE5D8; border: 1px solid #2C2925; border-radius: 3px; padding: 0 8px; font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 12px">
+          <span style="color: #8C8478">–</span>
+          <input aria-label="Last frame" value="239" style="width: 54px; height: 28px; box-sizing: border-box; background: #131211; color: #ECE5D8; border: 1px solid #2C2925; border-radius: 3px; padding: 0 8px; font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 12px">
+          <button style="height: 28px; padding: 0 10px; background: transparent; color: #B3AA9C; border: 1px solid transparent; border-radius: 3px">Whole clip</button>
+          <button style="height: 34px; padding: 0 18px; background: #ECE5D8; color: #171512; border: 1px solid #ECE5D8; border-radius: 3px; font-weight: 600">Save video</button>
+        </div>
+
+        <!-- timeline: ticks, range, data strips -->
+        <div style="display: grid; grid-template-columns: 34px 1fr; gap: 3px 10px; align-items: center; font-family: 'Cascadia Mono', 'JetBrains Mono', monospace; font-size: 10px; color: #8C8478">
+          <span></span>
+          <div style="position: relative; height: 14px">
+            <sc-for list="{{ ticks }}" as="t" hint-placeholder-count="13"><span style="position: absolute; left: {{ t.left }}; transform: translateX(-50%)">{{ t.label }}</span></sc-for>
+          </div>
+          <span>frame</span>
+          <div style="position: relative; height: 18px; background: #26231F; border-radius: 2px">
+            <span style="position: absolute; left: 50.2%; top: -3px; bottom: -3px; width: 2px; background: #E9BE5A"></span>
+          </div>
+          <span>keypoints</span>
+          <div style="height: 4px; background: #43D9C6"></div>
+          <span>skeleton</span>
+          <div style="height: 4px; background: #F59E5B"></div>
+          <span>disputed</span>
+          <div style="position: relative; height: 4px">
+            <sc-for list="{{ doubt }}" as="d" hint-placeholder-count="7"><span style="position: absolute; top: 0; bottom: 0; left: {{ d.left }}; width: {{ d.width }}; background: #FF5C8A"></span></sc-for>
+          </div>
+        </div>
+
+        <!-- stride diagram: stance of each hoof by frame -->
+        <div style="display: grid; grid-template-columns: 34px 1fr; gap: 4px 10px; align-items: center; padding-top: 6px; border-top: 1px solid #2C2925">
+          <span></span>
+          <div style="display: flex; justify-content: space-between; font-size: 12px">
+            <span style="font-weight: 600">Hoof stance</span>
+            <span style="color: #8C8478">trot: diagonal pairs LF+RH and RF+LH · click a track to mark by hand</span>
+          </div>
+          <sc-for list="{{ lanes }}" as="lane" hint-placeholder-count="4">
+            <span style="font-family: Bahnschrift, 'Barlow Semi Condensed', sans-serif; font-size: 13px; color: #B3AA9C">{{ lane.name }}</span>
+            <div style="position: relative; height: 11px; background: #131211">
+              <sc-for list="{{ lane.bars }}" as="b" hint-placeholder-count="9"><span style="position: absolute; top: 0; bottom: 0; left: {{ b.left }}; width: {{ b.width }}; background: {{ lane.color }}"></span></sc-for>
+              <span style="position: absolute; left: 50.2%; top: -2px; bottom: -2px; width: 2px; background: #E9BE5A"></span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer style="height: 26px; flex: none; display: flex; align-items: center; gap: 18px; padding: 0 18px; border-top: 1px solid #2C2925; background: #181715; color: #8C8478; font-size: 12px; white-space: nowrap; overflow: hidden">
+    <span>23604: horse in 100 % of frames, 80 % of keypoints above threshold</span>
+    <span>21386: horse in 100 % of frames, 76 % of keypoints above threshold</span>
+    <span style="margin-left: auto">Space: play · I / O: range · Ctrl+O: video</span>
+    <span style="font-family: 'Cascadia Mono', 'JetBrains Mono', monospace">0.8</span>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var N = 240;
+    var pct = function (f) { return (100 * f / N).toFixed(2) + '%'; };
+    var span = function (iv) { return { left: pct(iv[0]), width: pct(iv[1] - iv[0] + 1) }; };
+    var stance = [
+      [[11,22],[40,47],[66,73],[91,103],[120,129],[146,154],[172,181],[199,210],[227,239]],
+      [[0,8],[26,35],[52,60],[77,86],[103,117],[132,142],[157,167],[184,195],[211,239]],
+      [[2,11],[27,33],[54,59],[79,85],[104,114],[133,140],[159,165],[185,193],[212,239]],
+      [[15,21],[40,46],[66,73],[89,100],[119,128],[146,153],[170,180],[198,208],[219,239]]
+    ];
+    var names = ['LF', 'RF', 'LH', 'RH'];
+    var colors = ['#5AA9FF', '#FF6B7A', '#5AA9FF', '#FF6B7A'];
+    var ticks = [];
+    for (var f = 0; f <= 240; f += 20) { ticks.push({ left: pct(Math.min(f, 239)), label: String(f) }); }
+    return {
+      ticks: ticks,
+      doubt: [[11,16],[22,28],[35,41],[86,90],[116,120],[129,134],[142,147]].map(span),
+      lanes: stance.map(function (iv, k) { return { name: names[k], color: colors[k], bars: iv.map(span) }; })
+    };
+  }
+}
+</script>
+</body>
+</html>

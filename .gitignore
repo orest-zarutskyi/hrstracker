@@ -1,0 +1,14 @@
+# data (videos, keypoints, skeletons, models, labels) and Python environments are not in git
+data/
+dlc_env/
+horse_v2/logs/
+__pycache__/
+*.pyc
+.venv/
+test_data/
+_archive/
+# intermediate files of tools/benchmark_solver.py and tools/make_media.py
+reports/solver_benchmark/_work/
+docs/media/_*
+.pytest_cache/
+.ruff_cache/
